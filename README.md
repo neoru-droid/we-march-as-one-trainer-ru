@@ -1,10 +1,15 @@
-# We March as One - Переход на единую страницу проекта
+# We March as One - Мод-меню и таблица Cheat Engine
 
-Этот отдельный репозиторий заархивирован: русификатор со всеми 5 шрифтами, внутриигровое мод-меню (10 функций) и таблица Cheat Engine для **We March as One** объединены на одной странице релиза.
+Внутриигровое мод-меню на русском (золото, слава, бой, открытие кампании) и таблица Cheat Engine (`.CT`) для одиночной игры **We March as One** (Windows и Steam Deck).
 
-- **[Все файлы, мод-меню и обновления на Boosty](https://boosty.to/cd_tixo/posts/73fae114-79d9-4305-99cc-8d8af1d157ce)**
-- **[Основной репозиторий игры на GitHub](https://github.com/neoru-droid/we-march-as-one-ru)** · [Прежние архивы v1.0.0 в Releases](https://github.com/neoru-droid/we-march-as-one-trainer-ru/releases)
-- **[Все переводы и мод-меню с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/games/we-march-as-one/)**
-- **Обновления и новые релизы в Telegram:** [@neoru_droid](https://t.me/neoru_droid)
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/we-march-as-one/)**
 
-Все релизы открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [странице Boosty](https://boosty.to/cd_tixo).
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/we-march-as-one-trainer-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/73fae114-79d9-4305-99cc-8d8af1d157ce) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
+## Ссылки
+
+- [Страница игры с видео-демо и установкой](https://neoru-droid.github.io/games/we-march-as-one/)
+- [Отдельный русификатор текста и шрифтов (GitHub)](https://github.com/neoru-droid/we-march-as-one-ru)
+- [Все переводы и мод-меню с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)
+- [Зеркало архивов на GitHub Releases](https://github.com/neoru-droid/we-march-as-one-trainer-ru/releases/latest)
+- Лицензия: [MIT](LICENSE)
